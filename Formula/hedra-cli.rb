@@ -1,25 +1,25 @@
 class HedraCli < Formula
-  desc "Command-line interface for the Hedra Web API — API spec 3.24.10"
+  desc "Command-line interface for the Hedra Web API — API spec 3.26.9"
   homepage "https://www.hedra.com/docs"
-  version "9.0.0"
+  version "10.0.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/hedra-labs/hedra-cli/releases/download/v9.0.0/hedra-cli-aarch64-apple-darwin.tar.gz"
-      sha256 "faf88a18ff28cdaeaa9744cff5f3bf81c1ef1534a5dd67482b2aa92652c6cafa"
+      url "https://github.com/hedra-labs/hedra-cli/releases/download/v10.0.0/hedra-cli-aarch64-apple-darwin.tar.gz"
+      sha256 "b2cdb6d07995abd7a9dd03038291b668b43372c4cb39dafdc34681a6f1fb6b4e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hedra-labs/hedra-cli/releases/download/v9.0.0/hedra-cli-x86_64-apple-darwin.tar.gz"
-      sha256 "20f66895a840f20d0ccbb564cdce573c2e2015b60fbe7095b961394166f984e5"
+      url "https://github.com/hedra-labs/hedra-cli/releases/download/v10.0.0/hedra-cli-x86_64-apple-darwin.tar.gz"
+      sha256 "909920a1daff42d452179e063a98fcffb90d5e40e0b4d8246e2567acf1bf0508"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/hedra-labs/hedra-cli/releases/download/v9.0.0/hedra-cli-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "ae2e2f5ff0a20ef4b463be3e059214976a720a3d97b3c240820cc2f66a06ee0b"
+      url "https://github.com/hedra-labs/hedra-cli/releases/download/v10.0.0/hedra-cli-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "c5b43d4ebeecf8544ed42d4c15248c17efdfda62a7b4dc9445f316132f66347a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hedra-labs/hedra-cli/releases/download/v9.0.0/hedra-cli-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "22cf7eab7aa109778074e92a3d69e466d0da04fc7c8e7d038524ddc49aac175d"
+      url "https://github.com/hedra-labs/hedra-cli/releases/download/v10.0.0/hedra-cli-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "ba3e44b9ce481fc67c3826af444ad0344b9bcb3038d8e8c141db96bfbec09bd6"
     end
   end
   license "Apache-2.0"
